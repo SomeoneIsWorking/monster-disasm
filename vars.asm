@@ -552,9 +552,9 @@ SE_TVSTATIC3		.equ $6D
 SE_1UP			.equ $70
 SE_PLAYERDEATH		.equ $71
 SE_PAUSE		.equ $72
-DMC_HITOM		.equ $73
+DMC_LOTOM		.equ $73
 DMC_MIDTOM		.equ $74
-DMC_LOTOM		.equ $75
+DMC_HITOM		.equ $75
 DMC_SNARE		.equ $76
 DMC_BASS		.equ $77
 DMC_VAMPIREHURT		.equ $78

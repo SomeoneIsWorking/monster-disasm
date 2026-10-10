@@ -3881,7 +3881,7 @@ HandlePlayerCollisionY_PosYRightPrio:
 	;Check to set collision type bottom
 	tay
 	beq PlayerCollSub00
-	bne HandlePlayerGroundCollision_SetType
+	bne HandlePlayerCollisionY_SetType
 HandlePlayerCollisionY_PosYCheckMid:
 	;Get collision type bottom middle
 	lda Enemy_X,x
@@ -3889,7 +3889,7 @@ HandlePlayerCollisionY_PosYCheckMid:
 	lda Enemy_XHi,x
 	sta $09
 	jsr GetCollisionType
-HandlePlayerGroundCollision_SetType:
+HandlePlayerCollisionY_SetType:
 	;Set collision type bottom
 	sta PlayerCollTypeBottom,x
 HandlePlayerCollisionY_JT:
@@ -4082,7 +4082,7 @@ PlayerCollSub13_SetY:
 	;Set slope top collision tile Y offset
 	ldy $11
 	sty $16
-	jmp HandlePlayerGroundCollision_SetType
+	jmp HandlePlayerCollisionY_SetType
 PlayerCollSub13_Nothing2:
 	;Clear player jump down timer
 	jsr ClearJumpDownTimer

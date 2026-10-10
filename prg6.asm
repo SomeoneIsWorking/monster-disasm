@@ -2039,9 +2039,9 @@ NoiseSoundIDTable:
 	.db SE_MIDCRASHNOISE
 	.db SE_SNARENOISE
 	.db SE_HICRASHNOISE
-	.db DMC_HITOM
-	.db DMC_MIDTOM
 	.db DMC_LOTOM
+	.db DMC_MIDTOM
+	.db DMC_HITOM
 	.db SE_LOCRASHNOISE
 	.db DMC_SNARE
 	.db DMC_BASS
@@ -3003,11 +3003,11 @@ SoundHeaderTable:
 	.db $04				;$72  Pause
 	.dw SndEff72Ch4Data		;
 	;DMC
-	.db $06				;$73  DMC high tom-tom
+	.db $06				;$73  DMC low tom-tom
 	.dw DMCInstrumentTable+$00	;
 	.db $06				;$74  DMC mid tom-tom
 	.dw DMCInstrumentTable+$04	;
-	.db $06				;$75  DMC low tom-tom
+	.db $06				;$75  DMC high tom-tom
 	.dw DMCInstrumentTable+$08	;
 	.db $06				;$76  DMC snare drum
 	.dw DMCInstrumentTable+$0C	;

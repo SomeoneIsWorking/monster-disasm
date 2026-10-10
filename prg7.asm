@@ -253,7 +253,7 @@ DMCBossDeathData:
 DMCBossDeathDataEnd:
 
 DMCInstrumentTable:
-	;DMC high tom-tom
+	;DMC low tom-tom
 	.db $0C,$7F
 	.db (DMCTomTomData>>6)&$FF
 	.db (DMCTomTomDataEnd-DMCTomTomData)>>4
@@ -261,7 +261,7 @@ DMCInstrumentTable:
 	.db $0D,$7F
 	.db (DMCTomTomData>>6)&$FF
 	.db (DMCTomTomDataEnd-DMCTomTomData)>>4
-	;DMC low tom-tom
+	;DMC high tom-tom
 	.db $0E,$7F
 	.db (DMCTomTomData>>6)&$FF
 	.db (DMCTomTomDataEnd-DMCTomTomData)>>4
