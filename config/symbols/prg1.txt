@@ -1,0 +1,19 @@
+// prg1.asm: the labels the port uses.
+HUDVRAMBaseTable = 0x80A1; // type:data
+DrawHUDRowSub = 0x80C0; // type:func
+DrawHUDRowSub_NextRow = 0x80FF; // type:func
+DrawHUDRowSub_IncVRAMPointer = 0x8101; // type:func
+DrawHUDScoreSub = 0x81B0; // type:func
+DrawHUDHPSub = 0x81F2; // type:func
+GetHUDBGDataPointers = 0x821E; // type:func
+GetHUDBGDataOffset = 0x8238; // type:func
+HUDBGDataOffsetTable = 0x8245; // type:data
+DrawHUDBGP1 = 0x824C; // type:func
+DrawHUDBGP2 = 0x825A; // type:func
+TitleMonstersOutSub1 = 0xB9CE; // type:func
+TitleMonstersOutEnemyCHRBank = 0xBAAD; // type:data
+TitleMonstersOutEnemySprite = 0xBABD; // type:data
+RunGameSubmode_TitleMain = 0xBC0C; // type:func
+RunGameSubmode_TitleStartFlash = 0xBC7E; // type:func
+RunGameSubmode_TitleMenu = 0xBCA0; // type:func
+RunGameSubmode_TitleMenuFlash = 0xBCFB; // type:func

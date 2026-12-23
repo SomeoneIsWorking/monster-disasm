@@ -1,0 +1,3 @@
+// prg4.asm: the labels the port uses.
+UpdateEnemyAnimation = 0x884A; // type:func
+Enemy34_Sub0 = 0x8E19; // type:func

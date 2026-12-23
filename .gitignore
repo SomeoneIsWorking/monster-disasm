@@ -1,0 +1,6 @@
+# Local build output and the user's own ROM.
+/build/
+*.nes
+*.lst
+*.mlb
+__pycache__/

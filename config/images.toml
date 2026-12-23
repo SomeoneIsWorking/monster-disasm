@@ -1,0 +1,33 @@
+# The game's memory as the port sees it: 16 KiB of program ROM per image, as in prg0.asm to prg7.asm. Banks 0 to 6 share
+# $8000-$BFFF, bank 7 is always at $C000-$FFFF. The mapper switches 8 KiB halves, so an address below $C000 needs its bank.
+# USA version, iNES payload CRC32 E542E3CF. Read by symbol-constants; tools/check_build.py checks the names.
+
+[[image]]
+name = "prg1"
+symbols = "config/symbols/prg1.txt"
+sections = [{ name = "prg1", start = 0x8000, size = 0x4000, execute = true }]
+
+[[image]]
+name = "prg3"
+symbols = "config/symbols/prg3.txt"
+sections = [{ name = "prg3", start = 0x8000, size = 0x4000, execute = true }]
+
+[[image]]
+name = "prg4"
+symbols = "config/symbols/prg4.txt"
+sections = [{ name = "prg4", start = 0x8000, size = 0x4000, execute = true }]
+
+[[image]]
+name = "prg5"
+symbols = "config/symbols/prg5.txt"
+sections = [{ name = "prg5", start = 0x8000, size = 0x4000, execute = true }]
+
+[[image]]
+name = "prg7"
+symbols = "config/symbols/prg7.txt"
+sections = [{ name = "prg7", start = 0xC000, size = 0x4000, execute = true }]
+
+[[memory]]
+name = "ram"
+symbols = "config/symbols/ram.txt"
+sections = [{ name = "ram", start = 0x0000, size = 0x0800, execute = false }]
