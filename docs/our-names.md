@@ -69,6 +69,10 @@ when the port reads its addresses from `config/`. Port functions named by addres
 | `5:8002` | `override_func_8002_b5_sprite_emit_loop` | two of the `nop`s before `DrawEnemySprites` |
 | `7:DE05` | `override_func_DE05` | `UpdateLevelCollision_Horiz_TopTile2+8` |
 
+Some tables count from 1 and are read from before their first entry, so the port's literal is lower than the label: `$815B`, `$95B2`
+and `$A525` (two bytes before `SpriteDataPlayerPointerTable`, `SpriteDataEnemyPointerTable`, `SpriteDataBossPointerTable`), `$D925`
+(`IRQHeightTable-1`) and `$EC73` (`WriteVRAMBufferPPU_CTRLTable-1`). `$8935` is `PlayerSlopeXVelTable+$C`.
+
 ## Memory
 
 | address | our notes said | disassembly |

@@ -1,5 +1,8 @@
 // prg5.asm: the labels the port uses.
 DrawEnemySprites = 0x8004; // type:func
 DrawSprite = 0x8068; // type:func
+SpriteDataPlayerPointerTable = 0x815D; // type:data
+SpriteDataEnemyPointerTable = 0x95B4; // type:data
+SpriteDataBossPointerTable = 0xA527; // type:data
 MoveSelectEnemies = 0xB331; // type:func
 MoveSelectEyeSub = 0xB33A; // type:func
